@@ -2,11 +2,10 @@
 
 ---
 
-## Task 1: Initialize Next.js Project
+## Task 1: Initialize Next.js Project *DONE*
 
 ### Subtasks
 
-* Create Next.js app (App Router)
 * Install dependencies:
 
   * @supabase/supabase-js
@@ -32,7 +31,7 @@
 
 ---
 
-## Task 2: Create Supabase Project
+## Task 2: Create Supabase Project *DONE*
 
 ### Subtasks
 
